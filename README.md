@@ -22,7 +22,7 @@ leaks databases, and social media enumeration, all in one place.
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/blacksite-osint.git
+git clone https://github.com/inayathussain786305/Blacksite-osint.git
 cd blacksite-osint
 chmod +x blacksite-osint.sh
 
